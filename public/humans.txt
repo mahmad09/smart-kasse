@@ -1,0 +1,12 @@
+/* TEAM */
+
+Company: SmartKasse
+Website: https://smartkasse.dk
+Email: kontakt@Smartkasse.dk
+
+/* SITE */
+
+Framework: React
+Build Tool: Vite
+Hosting: Vercel
+Language: English

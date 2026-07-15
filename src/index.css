@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+@plugin "@tailwindcss/typography";
+
+@theme {
+	--breakpoint-xs: 430px;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	min-width: 320px;
+	font-family: 'Inter', sans-serif;
+	background: #f8fafc;
+	color: #0f172a;
+	text-rendering: geometricPrecision;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+button {
+	cursor: pointer;
+}
+
+.gradient-text {
+	background: linear-gradient(135deg, #0f172a 0%, #0d9488 50%, #84cc16 100%);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.hero-bg {
+	background:
+		radial-gradient(circle at top left, rgba(20, 184, 166, 0.12), transparent 35%),
+		radial-gradient(circle at top right, rgba(132, 204, 22, 0.12), transparent 35%), #f8fafc;
+}
+
+.glass-card {
+	background: rgba(255, 255, 255, 0.8);
+	backdrop-filter: blur(16px);
+	border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+body {
+	font-family: 'Inter', sans-serif;
+}
+.font-display {
+	font-family: 'DM Serif Display', serif;
+}
